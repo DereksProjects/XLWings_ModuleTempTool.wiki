@@ -1,0 +1,3 @@
+
+20191025: 
+      Tested Miami spreadsheet Angle of Incidence(AOI) and Global Plane of Array(POA) against pvlib lib calculations.  Miami spreadsheet has a seasonal error at most being 3 degrees off of AOI.  PvLib was determined to be more accurate in calculations after diving into Miami spreadsheet more and determining that it was using an approximation.  PvLib uses the NREL SPA algorithm that is more accurate than the approximation.  Future tests will be to compare the POA with the pvlib AOI and see if accuracy compared to PvLib POA accuracy.  Miami spreadsheet depends on AOI for POA output.  
